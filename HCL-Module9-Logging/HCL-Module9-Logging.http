@@ -1,0 +1,6 @@
+@HCL_Module9_Logging_HostAddress = http://localhost:5253
+
+GET {{HCL_Module9_Logging_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
